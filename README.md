@@ -12,9 +12,13 @@ If you want to attend our meetups, please sign up [here](https://www.meetup.com/
 
 ## Links & Resources
 
-* Meetup page: [link](https://www.meetup.com/strasbourg-deep-learning-meetup/)
-* Facebook group: [link](https://www.facebook.com/groups/343110153013312)
-* Team: Robert Maria ([email](mailto:maria11robert@gmail.com))
+* [Meetup page](https://www.meetup.com/strasbourg-deep-learning-meetup/)
+* [Facebook group](https://www.facebook.com/groups/343110153013312)
+* Team
+  * [Laura Martel](https://www.linkedin.com/in/laura-martel-ai/)
+  * [Julien Brodier](https://www.linkedin.com/in/blockchainer/)
+  * [Robert Maria](https://www.linkedin.com/in/maria-robert-daniel/)
+  
 
 
 ## Presentations
