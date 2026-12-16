@@ -26,7 +26,7 @@ If you want to attend our meetups, please sign up [here](https://www.meetup.com/
 | Date       | Place | Speaker                   | Topic                                                                          | Slides                       |
 |:----------:|:---:|:-------------------------:|:------------------------------------------------------------------------------:|:----------------------------:|
 | 2026-12-10 | La Plage Digitale | Florian Keck | #M61: "IA & santé mentale" |[pdf](./Meetups/M61/IA_et_sante_mentale.pdf) |
-| 2026-12-05 | Digital Village | Eden Kharoub | #M60: "Déployer une IA souveraine" |
+| 2026-12-05 | Digital Village | Eden Kharoub | #M60: "Déployer une IA souveraine" |(./Meetups/M60/Votre_IA_vos_machines_vos_regles.pdf) |
 | 2026-11-28 | Digital Village | Aleksandr Tiulkanov | #M59: "IA agentique et droit européen" |
 | 2026-11-07 | Digital Village | Erwan Coubret | #M58: "Flots.app : l’organisation de demain : IA et Humain" |
 | 2026-10-08 | Digital Village | Youri Durand, Fadi Sultan, Julien Brodier | #M57: "Lea Learn : EdTech Agents" |  
